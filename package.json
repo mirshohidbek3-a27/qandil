@@ -1,0 +1,9 @@
+{
+  "name": "lumora-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LUMORA premium chandelier storefront",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}

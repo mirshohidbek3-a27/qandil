@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LUMORA — premium qandillar va zamonaviy yoritish kolleksiyasi.">
+<title>LUMORA — Illuminate Your World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div class="announcement">LUMORA ATELIER <span>—</span> ILLUMINATE YOUR WORLD</div>
+<header class="navbar">
+  <a class="brand" href="#home"><span class="brand-mark">L</span><span>LUMORA<small>ILLUMINATE YOUR WORLD</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish">☰</button>
+  <nav id="mainNav"><a href="#home" data-i18n="home">Bosh sahifa</a><a href="#catalog" data-i18n="catalog">Katalog</a><a href="#categories" data-i18n="categories">Kategoriyalar</a><a href="#about" data-i18n="about">Biz haqimizda</a><a href="#contact" data-i18n="contact">Aloqa</a></nav>
+  <div class="nav-actions">
+    <select id="language" aria-label="Til"><option value="uz">UZ</option><option value="uzc">ЎЗ</option><option value="ru">RU</option><option value="en">EN</option></select>
+    <button class="icon-btn" id="themeToggle" title="Rejimni almashtirish">☼</button>
+    <button class="icon-btn" id="favNav" title="Sevimlilar">♡ <span id="favCount">0</span></button>
+    <button class="cart-nav" id="cartOpen">Savatcha <b id="cartCount">0</b></button>
+    <a class="login-link" href="login.html" data-i18n="login">Kirish</a>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-content"><p class="eyebrow">LIGHTING, REIMAGINED</p><h1>Yorug‘lik —<br><em>san’at shaklida.</em></h1>
+  <p class="hero-copy">Har bir makonga o‘ziga xos kayfiyat bag‘ishlaydigan nafis qandillar kolleksiyasini kashf eting.</p>
+  <a class="gold-btn" href="#catalog" data-i18n="explore">Kolleksiyani ko‘rish <span>↗</span></a>
+  <div class="hero-note"><span>01 / 46</span><i></i><span>TIMELESS LIGHTING</span></div></div>
+  <div class="hero-art"><div class="hero-image-wrap"><img src="assets/images/lumora-01.jpg" alt="LUMORA premium qandil"></div><div class="hero-stamp">L<br><small>EST. 2026</small></div><div class="hero-caption">THE ART OF LIGHT</div></div>
+</section>
+<section class="trust-row"><div><strong>46+</strong><span>Tanlangan dizayn</span></div><div><strong>Premium</strong><span>Sifat va uslub</span></div><div><strong>24 oy</strong><span>Kafolat</span></div><div><strong>Timeless</strong><span>Har doim dolzarb</span></div></section>
+<section class="section categories-section" id="categories"><div class="section-head"><div><p class="eyebrow">DISCOVER YOUR STYLE</p><h2 data-i18n="chooseCategory">Uslubingizni tanlang</h2></div><a href="#catalog" class="text-link" data-i18n="allProducts">Barcha mahsulotlar ↗</a></div><div class="category-grid" id="categoryGrid"></div></section>
+<section class="section catalog-section" id="catalog"><div class="section-head"><div><p class="eyebrow">THE LUMORA COLLECTION</p><h2 data-i18n="catalogTitle">Yorqin taassurotlar</h2><p class="muted" data-i18n="catalogSub">Makoningizga mos mukammal yoritishni toping.</p></div><span class="product-total" id="productTotal">46 PRODUCTS</span></div>
+<div class="toolbar"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Mahsulot qidirish..." data-i18n-placeholder="search"></label><select id="categoryFilter"><option value="all">Barcha kategoriyalar</option></select><select id="sortSelect"><option value="featured">Tavsiya etilgan</option><option value="low">Arzonidan qimmatiga</option><option value="high">Qimmatidan arzoniga</option><option value="name">Nom bo‘yicha</option></select><button id="showFav" class="outline-btn">♡ Sevimlilar</button></div>
+<div class="product-grid" id="productGrid"></div><p class="empty-state" id="emptyState" hidden>Hech qanday mahsulot topilmadi.</p>
+</section>
+<section class="editorial" id="about"><div class="editorial-image"><img src="assets/images/lumora-12.jpg" alt="LUMORA interyer yoritgichi"></div><div class="editorial-copy"><p class="eyebrow">OUR PHILOSOPHY</p><h2>Go‘zallik<br><em>detallarda.</em></h2><p>LUMORA — yorug‘likni oddiy ehtiyoj emas, interyerning eng muhim san’at asari sifatida ko‘radigan kolleksiya. Biz zamonaviy shakllar, nafis materiallar va puxta ishlangan detallarga e’tibor beramiz.</p><a href="#catalog" class="text-link">Kolleksiyani kashf eting ↗</a></div></section>
+<section class="quote-section"><p class="eyebrow">LIGHT MAKES THE MOMENT</p><h2>“To‘g‘ri yorug‘lik —<br><em>uyingizning ruhi.”</em></h2><span>LUMORA DESIGN HOUSE</span></section>
+<section class="contact-section" id="contact"><div><p class="eyebrow">LET’S TALK LIGHT</p><h2>Makoningizga<br><em>yorug‘lik qo‘shing.</em></h2></div><div><p class="muted">Mahsulotlar, buyurtmalar yoki hamkorlik bo‘yicha biz bilan bog‘laning.</p><a class="gold-btn" href="https://t.me/" target="_blank" rel="noopener">Telegram orqali bog‘lanish ↗</a><p class="contact-placeholder">Aloqa ma’lumotlarini README orqali sozlang.</p></div></section>
+</main>
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">L</span><span>LUMORA<small>ILLUMINATE YOUR WORLD</small></span></a><p>Yorug‘lik bilan yaratilgan nafis makonlar.</p><div class="footer-links"><a href="#about">Biz haqimizda</a><a href="#contact">Aloqa</a><a href="README.md">Ma’lumot</a></div><small>© 2026 LUMORA. Barcha huquqlar himoyalangan.</small></footer>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer"><div class="drawer-head"><h3>Savatcha</h3><button class="close-btn" data-close>×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="total-line"><span>Jami</span><strong id="cartTotal">0 so‘m</strong></div><button class="gold-btn full-btn" id="checkoutOpen">Buyurtma berish ↗</button><button class="clear-btn" id="clearCart">Savatchani tozalash</button></div></aside>
+<div class="modal" id="productModal"><button class="modal-close" data-close>×</button><div id="productDetail"></div></div>
+<div class="modal checkout-modal" id="checkoutModal"><button class="modal-close" data-close>×</button><p class="eyebrow">SECURE CHECKOUT</p><h2>Buyurtmani rasmiylashtirish</h2><form id="checkoutForm"><div class="form-grid"><label>Ism familiya<input name="name" required minlength="2" autocomplete="name"></label><label>Telefon raqami<input name="phone" required placeholder="+998 90 123 45 67" autocomplete="tel"></label><label>Telegram username <small>(ixtiyoriy)</small><input name="telegram" placeholder="@username"></label><label>Yetkazib berish manzili<input name="address" required minlength="5" autocomplete="street-address"></label><label class="wide">Qo‘shimcha izoh<textarea name="note" rows="3"></textarea></label></div><div class="checkout-total">Buyurtma summasi <strong id="checkoutTotal">0 so‘m</strong></div><p class="form-error" id="checkoutError" role="alert"></p><button class="gold-btn full-btn" type="submit" id="submitOrder">Buyurtmani yuborish ↗</button><p class="tiny-note">Buyurtma ma’lumotlari xavfsiz server API orqali yuboriladi.</p></form></div>
+<div class="modal success-modal" id="successModal"><div class="success-icon">✓</div><p class="eyebrow">ORDER RECEIVED</p><h2>Rahmat!</h2><p id="successMessage">Buyurtmangiz qabul qilindi.</p><button class="gold-btn" data-close>Davom etish</button></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/products.js"></script><script src="js/translations.js"></script><script src="js/cart.js"></script><script src="js/app.js"></script><script src="js/checkout.js"></script>
+</body></html>
